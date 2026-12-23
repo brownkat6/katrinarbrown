@@ -4,6 +4,7 @@ title: Reading
 ---
 ### Reads of 2026
 - tbd :)
+- *The Land and Its People*
 - *Red Rising Trilogy*
 - *Leaving the Atocha Station*
 - *The Hour of the Star*
