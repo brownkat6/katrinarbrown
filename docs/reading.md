@@ -54,6 +54,7 @@ title: Reading
 - *Blink*
 - *Outlive*
 - *The Soul of an Octopus*
+- *Stories of Your Life and Others*
 - *The Tipping Point*
 - *Outliers*
 - *The Circle*
